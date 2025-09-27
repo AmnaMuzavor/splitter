@@ -1,0 +1,147 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+   max-width: 800px;            
+  margin: 32px auto;            
+  padding: 20px;
+  min-height: 85vh;  
+  /* background: #daad8d; */
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #eee;
+  flex:1;
+  
+}
+@media (max-width: 1024px) and (min-width: 601px) {
+  .container {
+    max-width: 90%;     
+    padding: 10px;
+  }
+}
+
+p{
+  margin-top: 4px ; 
+  margin-bottom: 50px;
+  font-size: medium;
+  font-weight: 500;
+  color: #494646;
+}
+img{
+width: 50px;
+height: 50px;
+}
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px ;
+}
+
+ .buttons-sp {
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 10px;
+  /* background: #f97316; */
+  background: #bf6a6a;
+  border:none;
+   color: white;
+    padding: 10px;
+     width: 60%;
+      margin-bottom: 10px;
+}
+.buttons-sp{
+cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 10px;
+  /* background: #f97316; */
+    background: #bf6a6a;
+
+  border:none;
+   color: white;
+    padding: 10px;
+     width: 60%;
+      margin-bottom: 10px;
+}
+
+.buttons {
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 10px;
+  /* background: #f97316; */
+  background: #bf6a6a;
+
+  border:none;
+   color: white;
+    padding: 10px;
+     width: 60%;
+      margin-bottom: 10px;
+}
+
+.btn-2{
+    border:2px solid #e9e4e1ff;
+     color: #8f8782ff;
+      padding: 10px;
+       width: 60% ;
+         border-radius: 8px;
+
+}
+
+.input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.item, .person {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 5px;
+      width: 58%;
+}
+
+.item:hover, .person:hover {
+  background: #ddd;
+}
+
+
+
+.add-p-btn{
+    color: #3b210eff;
+    padding: 10px;
+    background: none;
+    border: none;
+    font-size: 20px;
+}
+
+.input-add-p{
+  display: flex; gap: 10px ; margin-top: 10px; margin-bottom: 10px;  min-width: 60%;
+}
+.hr{
+   width: 60%;
+    margin: 15px 0
+}
+.del-p-icon{
+   color:   #bf6a6a;
+;
+    background: none;
+   border: none;
+}
+.item{
+display: flex; justify-content: space-between; flex-wrap: wrap; margin-bottom: 5px; 
+background-color: white;
+}
